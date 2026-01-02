@@ -1,0 +1,85 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات رقمية سريعة</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+            direction: rtl;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .description {
+            padding: 20px;
+            font-size: 1.2em;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .services {
+            padding: 20px;
+        }
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+        .services li {
+            background-color: white;
+            margin: 10px auto;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 600px;
+        }
+        .contact {
+            padding: 20px;
+        }
+        .contact a {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+        }
+        .contact a:hover {
+            background-color: #128c7e;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>خدمات رقمية سريعة</h1>
+    </header>
+    <section class="description">
+        <p>نحن نقدم خدمات رقمية سريعة وموثوقة لمساعدتك في احتياجاتك اليومية. سواء كنت بحاجة إلى ترجمة، كتابة سيرة ذاتية، أو إعادة كتابة نصوص، نحن هنا لك.</p>
+    </section>
+    <section class="services">
+        <h2>خدماتنا</h2>
+        <ul>
+            <li>ترجمة النصوص من والى اللغات المختلفة</li>
+            <li>كتابة السيرة الذاتية والمساعدة في البحث عن عمل</li>
+            <li>إعادة كتابة النصوص لجعلها أكثر وضوحا وجاذبية</li>
+        </ul>
+    </section>
+    <section class="contact">
+        <a href="https://wa.me/1234567890?text=مرحبا، أريد الاستفسار عن خدماتكم">تواصل عبر واتساب</a>
+    </section>
+</body>
+</html>
